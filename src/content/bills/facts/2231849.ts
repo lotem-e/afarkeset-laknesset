@@ -9,11 +9,11 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2231849,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-11-29",
   officialName: "הצעת חוק הרב יהודה עמיטל והרב אהרון ליכטנשטיין (ציון זכרם ופועלם), התשפ\"ה-2025",
   type: "private",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-11-29",
   initiators: [
     {
       kind: "mk",
