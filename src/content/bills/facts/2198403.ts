@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2198403,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-11-30",
   officialName: "הצעת חוק בתי המשפט (תיקון - קביעת הרכבים בבית המשפט העליון וקביעת דיון נוסף), התשפ\"ה-2025",
   type: "private",
   committeeId: "constitution",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-11-30",
   initiators: [
     {
       kind: "mk",

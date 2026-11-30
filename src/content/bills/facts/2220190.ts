@@ -8,7 +8,7 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2220190,
-  syncedAt: "2026-11-23",
+  syncedAt: "2026-11-30",
   officialName: "הצעת חוק למניעת חרם חברתי בבתי ספר, התשפ\"ד-2024",
   type: "private",
   committeeId: "education",
@@ -27,14 +27,7 @@ export const facts: BillFacts = {
     {
       stage: "preliminary",
       state: "completed",
-      discussions: [],
-      vote: {
-        date: "2025-03-12",
-        inFavor: 26,
-        against: 0,
-        abstained: 2,
-        absent: 92
-      }
+      discussions: []
     },
     {
       stage: "firstPrep",

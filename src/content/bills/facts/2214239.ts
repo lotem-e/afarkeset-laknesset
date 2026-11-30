@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2214239,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-11-30",
   officialName: "הצעת חוק משפחות חיילים שנספו במערכה (תגמולים ושיקום) (תיקון - הסדרת הזכויות של יתומים בוגרים), התשפ\"ד-2024",
   type: "private",
   committeeId: "labor-welfare",
   status: "dropped",
   offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-11-30",
   initiators: [
     {
       kind: "mk",
