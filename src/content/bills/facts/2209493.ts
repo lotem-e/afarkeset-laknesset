@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2209493,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-01",
   officialName: "הצעת חוק הסדרת העיסוק בקרינה מייננת, התשפ\"ו-2025",
   type: "governmental",
   committeeId: "interior-environment",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-01",
   initiators: [
     {
       kind: "ministry",
