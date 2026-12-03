@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2225107,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-03",
   officialName: "הצעת חוק סדר הדין הפלילי (תיקון - הגבלת משך זמן החקירה המשטרתית וטיפול התביעה בתיק החקירה עד להגשת כתב אישום), התשפ\"ה-2024",
   type: "private",
   committeeId: "constitution",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-02",
   initiators: [
     {
       kind: "mk",
