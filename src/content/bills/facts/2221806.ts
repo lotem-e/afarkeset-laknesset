@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2221806,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-04",
   officialName: "הצעת חוק יישום הסכם הביניים בדבר הגדה המערבית ורצועת עזה (הגבלת פעילות) (תיקון מס' 4) (איסור פעילות בתחומי מדינת ישראל, אכיפה ועונשין), התשפ\"ה–2025",
   type: "private",
   committeeId: "national-security",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-03",
   initiators: [
     {
       kind: "mk",
