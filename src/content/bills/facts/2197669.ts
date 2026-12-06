@@ -9,11 +9,11 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2197669,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-06",
   officialName: "הצעת חוק שמירת הסביבה החופית (בחינה ועדכון של תוכניות), התשפ\"ג-2022",
   type: "private",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-06",
   initiators: [
     {
       kind: "mk",

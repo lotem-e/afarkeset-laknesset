@@ -8,7 +8,7 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2201200,
-  syncedAt: "2026-12-05",
+  syncedAt: "2026-12-06",
   officialName: "חוק-יסוד: השפיטה (תיקון מס' 4) ",
   type: "committee",
   committeeId: "constitution",
@@ -86,7 +86,14 @@ export const facts: BillFacts = {
     {
       stage: "first",
       state: "completed",
-      discussions: []
+      discussions: [],
+      vote: {
+        date: "2023-02-20",
+        inFavor: 63,
+        against: 47,
+        abstained: 0,
+        absent: 10
+      }
     },
     {
       stage: "secondThirdPrep",
@@ -277,7 +284,14 @@ export const facts: BillFacts = {
     {
       stage: "secondThird",
       state: "completed",
-      discussions: []
+      discussions: [],
+      vote: {
+        date: "2025-03-27",
+        inFavor: 67,
+        against: 1,
+        abstained: 2,
+        absent: 50
+      }
     }
   ]
 };
