@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2233165,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-08",
   officialName: "הצעת חוק לשיקום מהיר של מבנים שניזוקו במלחמת עם כלביא (תיקוני חקיקה), התשפ\"ה-2025",
   type: "private",
   committeeId: "interior-environment",
   status: "dropped",
   offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-08",
   initiators: [
     {
       kind: "mk",

@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2223637,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-08",
   officialName: "הצעת חוק עידוד שירות צבאי, לאומי או לאומי-אזרחי במוסדות להשכלה גבוהה, התשפ\"ה-2024",
   type: "private",
   committeeId: "education",
   status: "dropped",
   offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-08",
   initiators: [
     {
       kind: "mk",

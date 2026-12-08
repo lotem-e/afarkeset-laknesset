@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2208263,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-08",
   officialName: "הצעת חוק הקרימינולוגים השיקומיים, התשפ\"ג-2023",
   type: "private",
   committeeId: "labor-welfare",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-08",
   initiators: [
     {
       kind: "mk",
