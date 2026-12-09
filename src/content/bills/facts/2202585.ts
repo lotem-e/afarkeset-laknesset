@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2202585,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-09",
   officialName: "הצעת חוק השמירה על המקומות הקדושים (תיקון - ייעוץ הרבנות הראשית), התשפ\"ג-2023",
   type: "private",
   committeeId: "constitution",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-09",
   initiators: [
     {
       kind: "mk",
