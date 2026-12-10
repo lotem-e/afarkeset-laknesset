@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2221505,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-10",
   officialName: "הצעת חוק מס ערך מוסף (תיקון - פטור ממס על תשר), התשפ\"ה-2024",
   type: "private",
   committeeId: "finance",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-10",
   initiators: [
     {
       kind: "mk",

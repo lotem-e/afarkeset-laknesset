@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2211021,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-10",
   officialName: "הצעת חוק זיכרון טבח ה-7 באוקטובר - יד עוטף ישראל, התשפ\"ד-2023",
   type: "private",
   committeeId: "education",
   status: "dropped",
   offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-10",
   initiators: [
     {
       kind: "mk",
