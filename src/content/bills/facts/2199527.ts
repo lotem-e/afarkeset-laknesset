@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2199527,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-22",
   officialName: "הצעת חוק לימוד חובה (תיקון - חינוך חינם לפעוטות ולילדים), התשפ\"ג-2023",
   type: "private",
   status: "dropped",
   offPipelineReason: "נעצרה",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-22",
   initiators: [
     {
       kind: "mk",
