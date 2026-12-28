@@ -9,12 +9,12 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2220892,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-28",
   officialName: "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
   type: "private",
   committeeId: "constitution",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-27",
   initiators: [
     {
       kind: "mk",
