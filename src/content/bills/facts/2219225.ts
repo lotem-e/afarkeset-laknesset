@@ -9,11 +9,11 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2219225,
-  syncedAt: "2026-11-11",
+  syncedAt: "2026-12-30",
   officialName: "הצעת חוק המשטרה (חדירה לחומר מחשב), התשפ\"ד-2024",
   type: "private",
   status: "agenda",
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-29",
   initiators: [
     {
       kind: "mk",

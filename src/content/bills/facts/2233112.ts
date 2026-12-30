@@ -9,12 +9,14 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2233112,
-  syncedAt: "2026-12-03",
+  syncedAt: "2026-12-30",
   officialName: "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
   type: "private",
-  committeeId: "constitution",
-  status: "agenda",
-  lastUpdated: "2026-12-02",
+  committeeId: "special",
+  committeeName: "ועדת החוקה, חוק ומשפט",
+  status: "dropped",
+  offPipelineReason: "בדיון בוועדה על החלת דין רציפות",
+  lastUpdated: "2026-12-30",
   initiators: [
     {
       kind: "mk",
@@ -63,7 +65,13 @@ export const facts: BillFacts = {
     {
       stage: "secondThirdPrep",
       state: "inProgress",
-      discussions: []
+      discussions: [
+        {
+          date: "2027-01-05",
+          time: "11:30",
+          sessionId: 2248944
+        }
+      ]
     },
     {
       stage: "secondThird",
