@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2218127,
-  syncedAt: "2026-11-11",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה) (הארכת מועד לבקשת קבלת מימון), התשפ\"ד-2024",
   type: "private",
   committeeId: "interior-environment",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-04",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

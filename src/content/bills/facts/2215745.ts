@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2215745,
-  syncedAt: "2026-11-16",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק שירות המדינה (גימלאות) (תיקון - קצבה ליתום משני הוריו), התשפ\"ד-2024",
   type: "private",
   committeeId: "labor-welfare",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-15",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

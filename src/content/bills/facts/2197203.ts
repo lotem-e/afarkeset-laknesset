@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2197203,
-  syncedAt: "2026-12-01",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק הדרכונים (תיקון - מתן דרכון לעולה), התשפ\"ג-2022",
   type: "private",
   committeeId: "interior-environment",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-30",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

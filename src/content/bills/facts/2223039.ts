@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2223039,
-  syncedAt: "2026-11-26",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק לביטול הפליה ברכישת מקרקעין ביהודה והשומרון, התשפ\"ה-2024",
   type: "private",
   committeeId: "foreign-defense",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-26",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

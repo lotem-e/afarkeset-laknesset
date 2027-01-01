@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2231303,
-  syncedAt: "2026-11-13",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק חובת פרסום שמותיהם של אסירים ביטחוניים ששוחררו ממאסר, התשפ\"ה-2025",
   type: "private",
   committeeId: "national-security",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-12",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

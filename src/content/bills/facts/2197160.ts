@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2197160,
-  syncedAt: "2026-11-11",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק זכויות הסטודנט (תיקון - העדפה מתקנת ללוחמים), התשפ\"ג-2022",
   type: "private",
   committeeId: "education",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-10",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

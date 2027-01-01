@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2197162,
-  syncedAt: "2026-12-08",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק העונשין (תיקון - החמרת ענישה בשל תקיפת צוות רפואי), התשפ\"ג-2022",
   type: "private",
   committeeId: "constitution",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-12-08",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

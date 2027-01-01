@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2196992,
-  syncedAt: "2026-12-09",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק הוועדה לטיפול במשפחות נעדרים אזרחיים, התשפ\"ג-2022",
   type: "private",
   committeeId: "national-security",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-12-09",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

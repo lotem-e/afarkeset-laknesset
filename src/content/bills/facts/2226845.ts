@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2226845,
-  syncedAt: "2026-12-03",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק פיצול תפקיד היועץ המשפטי לממשלה, התשפ\"ה-2025",
   type: "private",
   committeeId: "constitution",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-12-02",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

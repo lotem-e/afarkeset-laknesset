@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2196349,
-  syncedAt: "2026-12-09",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק זכויות החולה (תיקון - קביעת הוראות לעניין הכנסת חפצים ודברי מאכל למוסד רפואי), התשפ\"ג-2023",
   type: "private",
   committeeId: "health",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-12-09",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

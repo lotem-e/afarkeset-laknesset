@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2228260,
-  syncedAt: "2026-11-25",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק לתיקון מונחים בחקיקה (יהודה והשומרון), התשפ\"ה-2025",
   type: "private",
   committeeId: "constitution",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-24",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

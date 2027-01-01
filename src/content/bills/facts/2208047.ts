@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2208047,
-  syncedAt: "2026-12-18",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק הכשרות המשפטית והאפוטרופסות (תיקון - סמכויות האפוטרופוס), התשפ\"ג-2023",
   type: "private",
   committeeId: "constitution",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-12-17",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",

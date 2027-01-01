@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2240537,
-  syncedAt: "2026-11-11",
+  syncedAt: "2027-01-01",
   officialName: "פרק ד' (התחשבנות בין בתי חולים לקופות חולים לשנים 2026 עד 2030) (רק סעיף 16) מתוך הצעת חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנת התקציב 2026) התשפ\"ו-2026 [פוצלה לפי סעיף 84(ב) לתקנון] ",
   type: "governmental",
   committeeId: "health",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-11-04",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "ministry",

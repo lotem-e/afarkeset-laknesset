@@ -9,13 +9,13 @@ import type { BillFacts } from "../../types";
 
 export const facts: BillFacts = {
   billId: 2200934,
-  syncedAt: "2026-12-10",
+  syncedAt: "2027-01-01",
   officialName: "הצעת חוק להסדרת המגורים בשטחי מרעה, התשפ\"ג-2023",
   type: "private",
   committeeId: "interior-environment",
   status: "dropped",
-  offPipelineReason: "מוזגה עם הצעת חוק אחרת",
-  lastUpdated: "2026-12-10",
+  offPipelineReason: "נעצרה",
+  lastUpdated: "2026-12-31",
   initiators: [
     {
       kind: "mk",
